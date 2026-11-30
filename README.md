@@ -39,7 +39,3 @@ The tree panel in the cattle view can be collapsed by tapping its handle or swip
 ## Native Focus Farm MVP
 
 The current Expo app in `mobile/` now uses native React Native screens, Expo Router, SQLite, Zustand and Reanimated. It adds Farm Coins, focus XP, five plant species, persistent unlocks, kitten adoption/care, a coin shop, statistics, and optional notifications. Its entry point is Expo Router; the browser version above is retained separately. See `mobile/README.md` for setup, tested behavior, the one documented Worklets patch override, data migration, and device-release checks. Rewards/growth in the native MVP require completed sessions, replacing the older prototype's partial-minute growth rule.
-# Focus-farm-
-# Focus-farm-
-# Focus-farm-
-# focus-farm
