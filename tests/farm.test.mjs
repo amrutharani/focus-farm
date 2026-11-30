@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {FocusFarm} from '../src/farm.mjs';
+const session=(id,seconds)=>({id,focusedSeconds:seconds});
+test('the farm begins empty and permits one tree choice',()=>{const f=new FocusFarm();assert.equal(f.stage,-1);assert.equal(f.plant('invalid'),false);assert.equal(f.plant('apple'),true);assert.equal(f.plant('orange'),false);assert.equal(f.kind,'apple');assert.equal(f.stage,0);});
+test('four one-minute sessions do not produce four harvests',()=>{const f=new FocusFarm();f.plant('orange');for(let i=0;i<4;i++)f.credit(session(String(i),60));assert.equal(f.seconds,240);assert.equal(f.ready,0);assert.equal(f.harvest(),0);assert.equal(f.stage,1);});
+test('repeated timer ticks and reloads never double-count growth',()=>{const f=new FocusFarm();f.plant('apple');f.credit(session('one',20));f.credit(session('one',20));const restored=new FocusFarm(f.snapshot());restored.credit(session('one',20));restored.credit(session('one',60));assert.equal(restored.seconds,60);assert.equal(restored.stage,1);});
+test('planting during a session only credits later focused time',()=>{const f=new FocusFarm();f.credit(session('one',600));f.plant('peach',session('one',600));f.credit(session('one',660));assert.equal(f.seconds,60);});
+test('growth milestones are based on minutes, not session count',()=>{const f=new FocusFarm();f.plant('apple');for(const [seconds,stage] of [[59,0],[60,1],[300,2],[900,3],[1500,4]]){f.credit(session('one',seconds));assert.equal(f.stage,stage);}});
+test('harvest enters storage once, survives reload and regrows',()=>{const f=new FocusFarm();f.plant('peach');f.credit(session('one',1500));assert.equal(f.harvest(),1);assert.equal(f.harvest(),0);const restored=new FocusFarm(f.snapshot());assert.equal(restored.fruit,1);assert.equal(restored.stage,4);assert.equal(restored.ready,0);restored.credit(session('two',1500));assert.equal(restored.harvest(),1);assert.equal(restored.fruit,2);});
+test('breaks and missing session records add no growth',()=>{const f=new FocusFarm();f.plant('apple');f.credit(null);f.credit({});f.credit(session('one',0));assert.equal(f.seconds,0);});

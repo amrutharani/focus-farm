@@ -1,0 +1,5 @@
+R_DEF: Internal format may change without notice
+local
+string focus_blocker_description
+string focus_blocker_name
+xml focus_blocker_accessibility

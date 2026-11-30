@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Focus Farm",
+    "slug": "little-pause-garden",
+    "scheme": "focusfarm",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#fff4eb",
+    "android": {
+      "package": "com.littlepause.garden.expo"
+    },
+    "ios": {
+      "bundleIdentifier": "com.littlepause.garden.expo",
+      "supportsTablet": true
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-notifications",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": false,
+          "recordAudioAndroid": false,
+          "enableBackgroundPlayback": false,
+          "enableBackgroundRecording": false
+        }
+      ]
+    ]
+  }
+}

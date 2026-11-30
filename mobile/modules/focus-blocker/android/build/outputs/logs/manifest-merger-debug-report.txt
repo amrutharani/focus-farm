@@ -1,0 +1,88 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:1:1-18:12
+INJECTED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:1:1-18:12
+	package
+		INJECTED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:1:11-69
+queries
+ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:2:3-9:13
+intent#action:name:android.settings.SETTINGS
+ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:3:5-72
+action#android.settings.SETTINGS
+ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:3:13-63
+	android:name
+		ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:3:21-61
+intent#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:4:5-132
+action#android.intent.action.MAIN
+ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:4:13-64
+	android:name
+		ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:4:21-62
+category#android.intent.category.LAUNCHER
+ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:4:64-123
+	android:name
+		ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:4:74-121
+intent#action:name:android.intent.action.MAIN+category:name:android.intent.category.HOME
+ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:5:5-128
+category#android.intent.category.HOME
+ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:5:64-119
+	android:name
+		ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:5:74-117
+intent#action:name:android.intent.action.DIAL+data:scheme:tel
+ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:6:5-101
+action#android.intent.action.DIAL
+ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:6:13-64
+	android:name
+		ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:6:21-62
+data
+ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:6:64-92
+	android:scheme
+		ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:6:70-90
+	android:mimeType
+		ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:8:70-119
+intent#action:name:android.intent.action.MAIN+category:name:android.intent.category.APP_CONTACTS
+ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:7:5-136
+category#android.intent.category.APP_CONTACTS
+ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:7:64-127
+	android:name
+		ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:7:74-125
+intent#action:name:android.intent.action.VIEW+data:mimeType:vnd.android.cursor.dir/contact
+ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:8:5-130
+action#android.intent.action.VIEW
+ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:8:13-64
+	android:name
+		ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:8:21-62
+application
+ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:10:3-17:17
+service#expo.modules.focusblocker.FocusBlockerService
+ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:11:5-16:15
+	android:label
+		ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:12:7-49
+	android:exported
+		ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:12:50-73
+	android:permission
+		ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:13:7-73
+	android:name
+		ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:11:14-74
+intent-filter#action:name:android.accessibilityservice.AccessibilityService
+ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:14:7-112
+action#android.accessibilityservice.AccessibilityService
+ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:14:22-96
+	android:name
+		ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:14:30-94
+meta-data#android.accessibilityservice
+ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:15:7-115
+	android:resource
+		ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:15:62-113
+	android:name
+		ADDED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml:15:18-61
+uses-sdk
+INJECTED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml
+INJECTED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/AndroidManifest.xml

@@ -1,0 +1,4 @@
+expo.modules.focusblocker
+string focus_blocker_description
+string focus_blocker_name
+xml focus_blocker_accessibility

@@ -1,0 +1,12 @@
+{
+  "name": "little-pause",
+  "version": "1.1.0",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/test.mjs",
+    "android:sync": "node scripts/sync-android.mjs",
+    "expo:sync": "node scripts/sync-expo.mjs",
+    "expo:start": "npm --prefix mobile start"
+  }
+}

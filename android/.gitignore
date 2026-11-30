@@ -1,0 +1,5 @@
+.gradle/
+.gradle-bootstrap/
+local.properties
+**/build/
+app/src/main/assets/

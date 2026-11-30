@@ -1,0 +1,4 @@
+<resources>
+  <string name="focus_blocker_name">Focus Farm app blocking</string>
+  <string name="focus_blocker_description">During a focus session, Focus Farm detects the name of the app you open and covers selected apps with a focus screen. It does not read messages, screen text, or contacts, and sends no app activity off your device. Phone, Contacts, Settings, and emergency access remain available. You can disable this service here at any time.</string>
+</resources>

@@ -1,0 +1,9 @@
+expo.modules.focusblocker.focus-farm-blocker-pngs-0 /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/build/generated/res/pngs/debug
+expo.modules.focusblocker.focus-farm-blocker-updated_navigation_xml-1 /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/build/generated/updated_navigation_xml/debug
+expo.modules.focusblocker.focus-farm-blocker-mergeDebugResources-2 /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/build/intermediates/incremental/debug/mergeDebugResources/merged.dir
+expo.modules.focusblocker.focus-farm-blocker-mergeDebugResources-3 /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/build/intermediates/incremental/debug/mergeDebugResources/stripped.dir
+expo.modules.focusblocker.focus-farm-blocker-debug-4 /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/build/intermediates/merged_res/debug/mergeDebugResources
+expo.modules.focusblocker.focus-farm-blocker-debug-5 /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/build/intermediates/packaged_res/debug/packageDebugResources
+expo.modules.focusblocker.focus-farm-blocker-debug-6 /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/debug/res
+expo.modules.focusblocker.focus-farm-blocker-main-7 /home/amrutharani/Downloads/work/style-stories/pomodoro-garden/mobile/modules/focus-blocker/android/src/main/res
+gradleHome-0 /home/amrutharani/.gradle
